@@ -1,4 +1,4 @@
 # SIA-SIS
-Official implement for "Cross-View Generalist-Specialist Collaboration for Sparsely Instance-Annotated Surgical Instrument Segmentation"
+Official implement for "Sparse Instance Annotation Enables Efficient Surgical Instrument Segmentation"
 
 Code will be released once accepted.
