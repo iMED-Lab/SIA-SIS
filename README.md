@@ -9,8 +9,8 @@ SIA-SIS uses one class-specific anchor annotation per instrument category in eac
 Run from the repository root:
 
 ```bash
-conda create -n SAM2 python=3.10 -y
-conda activate SAM2
+conda create -n SIA-SIS python=3.10 -y
+conda activate SIA-SIS
 pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
 ```
@@ -45,7 +45,7 @@ Checkpoints are saved to `code_seg/model/Edv17_Ours/`.
 python code_seg/test.py --data_root "data/Edv17/Test" --checkpoint "code_seg/model/Edv17_Ours/checkpoint_epoch_100.pth" --num_classes 7 --branch seq
 ```
 
-Predictions and `ch_dice`/`ch_iou` scores are saved to `code_seg/pred/Edv17_Ours_pred/`. Use `--branch pair` for the pairwise branch and `--help` for other options.
+Predictions and `dice`/`iou` scores are saved to `code_seg/pred/Edv17_Ours_pred/`. Use `--branch pair` for the pairwise branch and `--help` for other options.
 
 ## Acknowledgements
 
