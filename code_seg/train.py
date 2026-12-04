@@ -33,7 +33,7 @@ def parse_args():
     )
 
     # data
-    parser.add_argument("--train_root", type=str, default=r"E:\Github_Code\data\Edv17\Train", help="Path to Train folder")
+    parser.add_argument("--train_root", type=str, default="data/Edv17/Train", help="Path to Train folder")
     parser.add_argument("--num_classes", type=int, default=7, help="Number of foreground classes")
     parser.add_argument("--image_size", type=int, default=256, help="Resize image to image_size x image_size")
 

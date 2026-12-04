@@ -28,13 +28,13 @@ def parse_args():
     parser.add_argument(
         "--data_root",
         type=str,
-        default=r"E:\Github_Code\data\Edv17\Test",
+        default="data/Edv17/Test",
         help="Path to Test folder"
     )
     parser.add_argument(
         "--checkpoint",
         type=str,
-        default=r"E:\Github_Code\SIA-SIS\code_seg\model\Edv17_Ours\checkpoint_epoch_100.pth",
+        default="model/Edv17_Ours/checkpoint_epoch_100.pth",
         help="Path to model checkpoint"
     )
     parser.add_argument(

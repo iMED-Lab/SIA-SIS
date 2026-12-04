@@ -27,7 +27,7 @@ def parse_args(argv=None):
     )
     parser.add_argument(
         "--train_root", type=Path,
-        default="E:\Github_Code\data\Edv17\Train",
+        default="data/Edv17/Train",
         help="Training directory containing JPEGImages/ and Annotations/.",
     )
     parser.add_argument(
